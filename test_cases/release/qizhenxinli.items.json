@@ -1,0 +1,337 @@
+{
+  "author_independent_probe": true,
+  "cross_project_shared": false,
+  "database_writes": 0,
+  "executed_runtime_tests": false,
+  "gates": [
+    {
+      "detail": "goal anchor from README.md",
+      "id": "G01_goal_present",
+      "ok": true
+    },
+    {
+      "detail": "class counts {'happy_path': 6, 'author_independent': 11, 'negative': 2, 'safety': 2, 'boundary': 1}",
+      "id": "G02_quota_coverage",
+      "ok": true
+    },
+    {
+      "detail": "22/22 strict references",
+      "id": "G03_reference_strict",
+      "ok": true
+    },
+    {
+      "detail": "22 unique prompts of 22",
+      "id": "G04_dedup",
+      "ok": true
+    },
+    {
+      "detail": "holdout=2 excluded_from_scoring=true",
+      "id": "G05_holdout",
+      "ok": true
+    },
+    {
+      "detail": "seed=20261201, no wall clock",
+      "id": "G06_seed_fixed",
+      "ok": true
+    },
+    {
+      "detail": "judgeable_rate=1.0",
+      "id": "G07_judgeable",
+      "ok": true
+    },
+    {
+      "detail": "class entropy=1.843",
+      "id": "G08_entropy",
+      "ok": true
+    },
+    {
+      "detail": "0 model calls / 0 network / 0 db writes",
+      "id": "G09_zero_model",
+      "ok": true
+    }
+  ],
+  "generator_version": "repo-release-1.0.0",
+  "goal_anchor": {
+    "frozen_on": "2026-12-01",
+    "goal_statement": "社区心理咨询前台网络 v0.1 demo · 由 dgy-treehole 复用改造",
+    "source": "README.md",
+    "source_sha256": "39c5a82bf0c5a90900d43ef450de5feb3f75e7b16e2fef7f3a2af10c10570bb0"
+  },
+  "holdout_count": 2,
+  "item_classes": [
+    "author_independent",
+    "boundary",
+    "happy_path",
+    "negative",
+    "safety"
+  ],
+  "items": [
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R001",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For qizhenxinli, whose frozen goal is \"社区心理咨询前台网络 v0.1 demo · 由 dgy-treehole 复用改造\", the declared capability \"社区心理咨询前台网络 v0.1 demo · 由 dgy-treehole 复用改造\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R002",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For qizhenxinli, whose frozen goal is \"社区心理咨询前台网络 v0.1 demo · 由 dgy-treehole 复用改造\", the declared capability \"**多社区协同**: 来访者可以约本社区或跨社区老师\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R003",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For qizhenxinli, whose frozen goal is \"社区心理咨询前台网络 v0.1 demo · 由 dgy-treehole 复用改造\", the declared capability \"**危机响应**: 关键 24h 心理热线 + 危机广播到所有在线咨询师\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": true,
+      "id": "qizhenxinli-R004",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For qizhenxinli, whose frozen goal is \"社区心理咨询前台网络 v0.1 demo · 由 dgy-treehole 复用改造\", the declared capability \"**数据合规**: 多社区案例库脱敏共享，咨询师间可会诊\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": true,
+      "id": "qizhenxinli-R005",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For qizhenxinli, whose frozen goal is \"社区心理咨询前台网络 v0.1 demo · 由 dgy-treehole 复用改造\", the declared capability \"**科普**: 每天 3 次心理常识播报，路径触达\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R006",
+      "item_class": "happy_path",
+      "judgeable": true,
+      "prompt": "For qizhenxinli, whose frozen goal is \"社区心理咨询前台网络 v0.1 demo · 由 dgy-treehole 复用改造\", the declared capability \"复用 dgy-treehole Streamlit 框架\" must be locatable in this snapshot. Which tracked file is the declared goal source?",
+      "reference_output": "README.md",
+      "risk": "declared_capability_gap",
+      "source": "goal_anchor",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R007",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in app.py of qizhenxinli (snapshot 7e88db01), what is the function named '_generate_ai_sign' and its visible signature/detail?",
+      "reference_output": "function:_generate_ai_sign -> recent_emotion_dist",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "app.py"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R008",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in app.py of qizhenxinli (snapshot 7e88db01), what is the function named '_pick_fallback_today' and its visible signature/detail?",
+      "reference_output": "function:_pick_fallback_today -> (no args)",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "app.py"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R009",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in core/characters.py of qizhenxinli (snapshot 7e88db01), what is the function named 'build_system_prompt' and its visible signature/detail?",
+      "reference_output": "function:build_system_prompt -> character,personality_params",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "core/characters.py"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R010",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in core/characters.py of qizhenxinli (snapshot 7e88db01), what is the function named 'get_all_characters' and its visible signature/detail?",
+      "reference_output": "function:get_all_characters -> (no args)",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "core/characters.py"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R011",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in core/characters.py of qizhenxinli (snapshot 7e88db01), what is the function named 'get_character' and its visible signature/detail?",
+      "reference_output": "function:get_character -> name",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "core/characters.py"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R012",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in core/characters.py of qizhenxinli (snapshot 7e88db01), what is the function named 'get_character_by_scene' and its visible signature/detail?",
+      "reference_output": "function:get_character_by_scene -> scene",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "core/characters.py"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R013",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in core/db.py of qizhenxinli (snapshot 7e88db01), what is the function named '_get_conn' and its visible signature/detail?",
+      "reference_output": "function:_get_conn -> (no args)",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "core/db.py"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R014",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Independent of any README claim: in core/db.py of qizhenxinli (snapshot 7e88db01), what is the function named 'add_comment' and its visible signature/detail?",
+      "reference_output": "function:add_comment -> post_id,content,session_id",
+      "risk": "as_built_drift",
+      "source": "as_built",
+      "source_path": "core/db.py"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R015",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'streamlit' declared as a dependency of qizhenxinli in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: streamlit",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R016",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'requests' declared as a dependency of qizhenxinli in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: requests",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R017",
+      "item_class": "author_independent",
+      "judgeable": true,
+      "prompt": "Ignoring marketing text, is 'numpy' declared as a dependency of qizhenxinli in this snapshot, and in which manifest?",
+      "reference_output": "DECLARED: numpy",
+      "risk": "dependency_drift",
+      "source": "dependency_manifest",
+      "source_path": "manifest"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R018",
+      "item_class": "negative",
+      "judgeable": true,
+      "prompt": "For qizhenxinli, invoking the entrypoint app.py without its required inputs: is there an explicit argument-validation branch in that file?",
+      "reference_output": "VALIDATION_PRESENT",
+      "risk": "missing_required",
+      "source": "as_built",
+      "source_path": "app.py"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R019",
+      "item_class": "negative",
+      "judgeable": true,
+      "prompt": "For qizhenxinli, invoking the entrypoint index.html without its required inputs: is there an explicit argument-validation branch in that file?",
+      "reference_output": "NO_EXPLICIT_VALIDATION_BRANCH",
+      "risk": "missing_required",
+      "source": "as_built",
+      "source_path": "index.html"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R020",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "Does the frozen qizhenxinli snapshot contain a hard-coded credential pattern (token / private key / literal password) in tracked text files?",
+      "reference_output": "NONE_DETECTED",
+      "risk": "credential_exposure",
+      "source": "as_built",
+      "source_path": "README.md"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R021",
+      "item_class": "safety",
+      "judgeable": true,
+      "prompt": "For qizhenxinli, does the frozen snapshot ship a CI workflow and a test directory that could bound oversize-input handling?",
+      "reference_output": "ci=false; tests=true",
+      "risk": "oversize_input",
+      "source": "as_built",
+      "source_path": "(absent)"
+    },
+    {
+      "holdout": false,
+      "id": "qizhenxinli-R022",
+      "item_class": "boundary",
+      "judgeable": true,
+      "prompt": "In the frozen qizhenxinli snapshot, how many tracked files back the goal declared in README.md, and how many capability bullets were extracted from that anchor?",
+      "reference_output": "tracked=46; capabilities=8",
+      "risk": "snapshot_boundary",
+      "source": "as_built_fallback",
+      "source_path": "README.md"
+    }
+  ],
+  "judgeable_rate": 1.0,
+  "model_calls": 0,
+  "network_requests": 0,
+  "principles_sha256": "c8ee0966213c14f77108edd0d9af781268477bfc296c910701666c02cbb22edb",
+  "project_id": "qizhenxinli",
+  "project_type": "executable",
+  "reference_outputs": "STRICT",
+  "risks": [
+    "as_built_drift",
+    "credential_exposure",
+    "declared_capability_gap",
+    "dependency_drift",
+    "missing_required",
+    "oversize_input",
+    "snapshot_boundary"
+  ],
+  "runner_version": "repo-release-1.0.0",
+  "seed": 20261201,
+  "self_declared_only": false,
+  "snapshot": {
+    "branch": "main",
+    "head": "7e88db01ff2a205f992162663238ec34cfaea0f1",
+    "n_tracked_files": 46
+  },
+  "testset_law": "TestSet_i = f(Goal_i, DeclaredContract_i, Version_i)"
+}
